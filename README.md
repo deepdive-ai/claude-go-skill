@@ -20,14 +20,13 @@ If tests fail, it stops and reports before touching anything else.
 
 ## Install
 
-Drop the `go/` folder into one of:
+Run this command — it clones the repo and names the folder correctly so Claude Code picks it up automatically:
 
-- `~/.claude/skills/` — available in every project
-- `.claude/skills/` in a specific project — scoped to that project
+```bash
+git clone https://github.com/deepdive-ai/claude-go-skill ~/.claude/skills/go
+```
 
-Or give your agent this prompt:
-
-> Install the claude-go-skill from https://github.com/deepdive-ai/-go into my `~/.claude/skills/go/` folder.
+That's it. No renaming, no config.
 
 ## Triggering
 
